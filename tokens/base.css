@@ -1,0 +1,6 @@
+body{margin:0;background:var(--surface-page);color:var(--text-body);font-family:var(--font-body);font-size:var(--fs-body);line-height:var(--lh-body);letter-spacing:var(--ls-body);-webkit-font-smoothing:antialiased;text-wrap:pretty}
+h1,h2,h3,h4{font-family:var(--font-display);color:var(--ink);line-height:var(--lh-heading);letter-spacing:var(--ls-heading);font-weight:700;margin:0}
+p{margin:0}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--link-hover)}
+::selection{background:var(--green-100)}

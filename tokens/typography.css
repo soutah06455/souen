@@ -1,0 +1,1 @@
+/* 書体・サイズ・行間・字間・ウェイト の値は tokens.json にあります。同じ --name を tokens.css が宣言します（styles.css が先頭で読み込む）。 */

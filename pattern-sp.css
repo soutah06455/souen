@@ -1,0 +1,29 @@
+/* スマホ版モック共通：枠・確認用の帯・動き・開閉。見た目（色・書体）は各案のHTML側 */
+html{background:#DADDDB}
+body{max-width:430px;margin:0 auto;min-height:100vh;padding-bottom:84px;position:relative;overflow-x:clip}
+[id]{scroll-margin-top:68px}
+.mock{display:flex;gap:2px;background:#151716;padding:6px;overflow-x:auto;white-space:nowrap}
+.mock a{font:700 11px/1 sans-serif;letter-spacing:.06em;padding:10px;color:#fff;text-decoration:none;background:rgba(255,255,255,.16);flex:none}
+.mock a.on{background:#fff;color:#151716}
+.ph{overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}
+.ph.imgon::before{content:"";position:absolute;inset:0;background:var(--img) center/cover no-repeat}
+.ph>span{position:relative;z-index:1}
+.io{opacity:0;transform:translateY(16px);transition:opacity .5s cubic-bezier(.22,.61,.36,1),transform .5s cubic-bezier(.22,.61,.36,1)}
+.io.in{opacity:1;transform:none}
+.wipe{clip-path:inset(0 100% 0 0);transition:clip-path .7s cubic-bezier(.22,.61,.36,1)}
+.wipe.in{clip-path:inset(0)}
+@media (prefers-reduced-motion:reduce){.io,.wipe{opacity:1;transform:none;clip-path:none;transition:none}.mq{animation:none!important}}
+.bar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;box-sizing:border-box;z-index:200;display:flex}
+.menu{display:none;position:fixed;top:0;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;box-sizing:border-box;z-index:300;overflow:auto}
+body.menu-open .menu{display:block}
+body:not(.closed) [data-closed]{display:none!important}
+body.closed [data-open]{display:none!important}
+summary{list-style:none;cursor:pointer;position:relative;box-sizing:border-box}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";position:absolute;right:0;top:50%;transform:translateY(-50%);font-weight:400}
+details[open] summary::after{content:"－"}
+.swipe{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.swipe::-webkit-scrollbar{display:none}
+.swipe>*{flex:0 0 84%;scroll-snap-align:center}
+.blk{display:block;box-sizing:border-box;width:100%}
+input,textarea{box-sizing:border-box;width:100%;font:inherit;font-size:16px;line-height:1.6;padding:12px 14px;border-radius:0;-webkit-appearance:none;appearance:none}
