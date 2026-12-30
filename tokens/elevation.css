@@ -1,6 +1,5 @@
 /* 角（--radius-*）と影（--shadow-*） の値は tokens.json にあります。同じ --name を tokens.css が宣言します（styles.css が先頭で読み込む）。 */
 :root{
 --border-hair:1px solid var(--line);--border-strong:1px solid var(--line-strong);--border-rule:2px solid var(--ink);/* 見出し下の罫 */
-/* 動き — 上質さのための最小限 */
---ease-out:cubic-bezier(.22,.61,.36,1);/* @kind other */--dur:.7s;/* @kind other */--dur-fast:.25s;/* @kind other */
 }
+/* 動きの値は tokens/motion.css にあります */

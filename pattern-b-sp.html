@@ -1,133 +1,221 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>案B 藍と白（スマホ）｜創園</title><link rel="stylesheet" href="pattern-sp.css"><style>
-@import url("https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@500;700;800&family=BIZ+UDPGothic:wght@400;700&display=swap");
-body{background:#fff;color:#1D2233;font-family:"BIZ UDPGothic",sans-serif;font-size:16px;line-height:2;letter-spacing:.04em}
-h1,h2,h3{font-family:"Kaisei Tokumin",serif;color:#1B2A4E;margin:0;line-height:1.6;letter-spacing:.1em;font-weight:700}
-h2{font-size:26px;text-align:center}
-p{margin:0}a{color:#4F5D80}a:hover{color:#1B2A4E}
-.sec{padding:72px 20px}
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>案B 藍と白（スマホ）｜創園 採用サイト</title>
+<script>
+// 出現前の状態は、JS が動くときだけ作る。3秒たっても出現の処理が始まらなければ解除する
+document.documentElement.classList.add('js');
+setTimeout(() => window.revealReady || document.documentElement.classList.remove('js'), 3000);
+</script>
+<link rel="stylesheet" href="pattern.css"><link rel="stylesheet" href="pattern-sp.css"><style>
+@import url("https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@700;800&family=BIZ+UDPGothic:wght@400;700&display=swap");
+/* 案B 藍と白（スマホ）。320〜430px。色・書体・角の決まりはパソコン版と同じ */
+:root{--navy:#1b2a4e;--navy-d:#111c38;--text:#1d2233;--sub:#4f5d80;--line:#d9dee8;--edge:#6f7da3;--tint:#f3f5f9;--hatch:#e9edf3;--leaf:#6fae2e;--on-navy:#dde3f0;
+--mincho:"Kaisei Tokumin",serif;--gothic:"BIZ UDPGothic","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;--header-h:64px}
+body{background:#fff;color:var(--text);font-family:var(--gothic);font-size:1rem;line-height:2;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-family:var(--mincho);font-weight:700;line-height:1.6;letter-spacing:.08em;color:var(--navy)}
+h2{font-size:1.75rem;text-align:center}
+h3{font-size:1.25rem}
+p{margin:0}
+a{color:var(--sub);text-decoration-thickness:1px;text-underline-offset:4px}
+:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
 .tate{writing-mode:vertical-rl}
-.eyebrow{font-size:13px;letter-spacing:.3em;color:#4F5D80;text-align:center}
-.btn{display:block;box-sizing:border-box;font-weight:700;letter-spacing:.12em;text-decoration:none;text-align:center;padding:16px 20px;font-size:16px;background:#1B2A4E;color:#fff;border-radius:999px;border:1px solid #1B2A4E}
-.btn:hover{color:#fff}
-.btn-ghost{background:#fff;color:#1B2A4E;border-color:#9AA6C4}.btn-ghost:hover{color:#1B2A4E}
-.ph{background:repeating-linear-gradient(-45deg,#E9EDF3 0 10px,#F3F5F9 10px 20px);border-radius:10px}
-.ph-label{background:#1B2A4E;color:#fff;font-size:12px;letter-spacing:.1em;padding:4px 10px;border-radius:4px}
-.io{filter:blur(4px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1),filter .7s cubic-bezier(.22,.61,.36,1)}.io.in{filter:none}
-.hd{position:sticky;top:0;z-index:150;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;background:rgba(255,255,255,.96)}
-.hd b{font-family:"Kaisei Tokumin",serif;font-weight:800;font-size:24px;letter-spacing:.18em;color:#1B2A4E}
-.mbtn{font-size:14px;font-weight:700;letter-spacing:.1em;min-height:44px;padding:0 18px;color:#1B2A4E;border:1px solid #9AA6C4;border-radius:999px;text-decoration:none;display:flex;align-items:center;background:#fff}
-.card{background:#fff;border:1px solid #D9DEE8;border-radius:10px;overflow:hidden}
-.card .ph{border-radius:0}
-.q{font-family:"Kaisei Tokumin",serif;font-weight:700;color:#1B2A4E;letter-spacing:.08em}
-.tl{display:grid;grid-template-columns:3.6em 20px 1fr;gap:0 12px}
-.tl b{font-family:"Kaisei Tokumin",serif;font-size:18px;color:#4F5D80;text-align:right}
-.tl i{display:flex;flex-direction:column;align-items:center}
-.tl i::before{content:"";width:12px;height:12px;border-radius:50%;background:#6FAE2E;margin-top:10px;flex:none}
-.tl i::after{content:"";flex:1;width:1px;background:#D9DEE8}
-.tl.last i::after{display:none}
-.tl div{padding-bottom:30px}
-.spec{border-collapse:collapse;width:100%}
-.spec th{text-align:left;vertical-align:top;padding:16px 10px 16px 0;border-bottom:1px solid #D9DEE8;width:5.5em;font-weight:400;color:#4F5D80;font-size:14px}
-.spec td{vertical-align:top;padding:16px 0;border-bottom:1px solid #D9DEE8;line-height:1.8}
-details{border-bottom:1px solid #D9DEE8}
-summary{padding:20px 36px 20px 0;font-family:"Kaisei Tokumin",serif;font-weight:700;color:#1B2A4E;line-height:1.7;min-height:44px}
-details p{padding:0 0 22px;font-size:15px}
-.kari{font-size:12px;color:#5A6480;margin-top:12px;text-align:center}
-.note{padding:16px 18px;background:#F3F5F9;border-radius:10px;font-weight:700;color:#1B2A4E;line-height:1.8;text-align:center}
-.menu{background:#fff;padding:14px 20px 40px}
-.menu a.lk{display:flex;align-items:center;justify-content:center;min-height:62px;border-bottom:1px solid #D9DEE8;font-family:"Kaisei Tokumin",serif;font-size:21px;font-weight:700;letter-spacing:.14em;color:#1B2A4E;text-decoration:none}
-.bar{gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -4px 20px rgba(27,42,78,.12)}
-.bar .btn{flex:1;padding:13px 8px;font-size:15px}
-input,textarea{border:1px solid #9AA6C4;border-radius:8px;background:#fff;color:#1D2233}
-label span{display:block;font-size:14px;color:#4F5D80;margin:14px 0 6px}
-</style></head><body>
-<div class="mock"><a href="pattern-a-sp.html">案A</a><a class="on" href="pattern-b-sp.html">案B</a><a href="pattern-c-sp.html">案C</a><a href="pattern-b-tsuchi.html">PC版</a><a href="#" id="recToggle">募集を止めた時の表示</a></div>
-<header class="hd"><a href="pattern-b-sp.html" style="text-decoration:none"><b>創園</b></a><a class="mbtn" href="#" data-menu="open">メニュー</a></header>
-<nav class="menu"><div style="display:flex;justify-content:flex-end"><a class="mbtn" href="#" data-menu="close">閉じる</a></div>
-<a class="lk" href="#works" data-menu="link">仕事内容</a><a class="lk" href="#people" data-menu="link">働く人</a><a class="lk" href="#flow" data-menu="link">1日の流れ</a><a class="lk" href="#recruit" data-menu="link">募集要項</a><a class="lk" href="#company" data-menu="link">会社概要</a>
-<a class="btn" href="#entry" data-menu="link" data-open style="margin-top:28px">応募する</a><a class="btn btn-ghost" href="tel:0439874055" style="margin-top:10px">電話する 0439-87-4055</a></nav>
+.sec{padding:64px 20px}
+.pt0{padding-top:0}
+.tint{background:var(--tint)}
+.center{text-align:center;text-wrap:balance;word-break:auto-phrase}
+.sec-lead{margin-top:16px}
+.kari{margin-top:24px;font-size:.875rem;line-height:1.75;color:var(--sub);text-align:center}
+.note{padding:16px;border-radius:8px;background:var(--tint);color:var(--navy);font-weight:700;line-height:1.75;text-align:center}
 
-<div style="display:grid;grid-template-columns:1fr 122px;gap:14px;padding:12px 20px 0;height:470px">
-<div class="ph io in"><span class="ph-label">写真：人物・縦位置（先輩の横顔）</span></div>
-<h1 class="tate io in" style="font-size:38px;letter-spacing:.12em;line-height:1.55;justify-self:end">土に近い仕事を、<br>誇りに。</h1>
+/* ヘッダーとメニュー */
+.hd{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 20px;background:#fff}
+.brand{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.brand b{font-family:var(--mincho);font-weight:800;font-size:1.25rem;line-height:1.5;letter-spacing:.1em;color:var(--navy)}
+.mbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--edge);border-radius:999px;background:#fff;color:var(--navy);font-size:.875rem;font-weight:700;letter-spacing:.08em;cursor:pointer}
+dialog.menu{padding:8px 20px 40px;background:#fff;color:var(--text)}
+.menu-top{display:flex;justify-content:flex-end}
+.lk{display:flex;align-items:center;justify-content:center;min-height:64px;border-bottom:1px solid var(--line);font-family:var(--mincho);font-weight:700;font-size:1.25rem;letter-spacing:.1em;color:var(--navy);text-decoration:none}
+.menu .btn{margin-top:8px}
+.menu nav+.btn{margin-top:32px}
+
+/* ボタン */
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 16px;border:1px solid var(--navy);border-radius:999px;background:var(--navy);color:#fff;font-weight:700;font-size:1rem;line-height:1.4;letter-spacing:.1em;white-space:nowrap;text-decoration:none;cursor:pointer;transition:scale var(--dur-press) var(--ease-move)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--edge)}
+.btn-white{background:#fff;color:var(--navy);border-color:#fff}
+.btn-onNavy{background:transparent;color:#fff;border-color:var(--edge)}
+.btn-off{background:var(--hatch);border-color:var(--hatch);color:#454c60;cursor:default}
+.blk{width:100%}
+@media (prefers-reduced-motion:no-preference){a.btn:active,button.btn:active{scale:.97}}
+
+/* 写真の場所（撮影前） */
+.ph{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;overflow:clip;border-radius:8px;background:repeating-linear-gradient(-45deg,var(--hatch) 0 10px,var(--tint) 10px 20px)}
+.tint .ph{background:repeating-linear-gradient(-45deg,var(--hatch) 0 10px,#fff 10px 20px)}
+.ph-label{position:relative;z-index:1;margin:8px;padding:4px 12px;border-radius:8px;background:var(--navy);color:#fff;font-size:.75rem;line-height:1.5;letter-spacing:.08em;text-align:center}
+
+/* 最初の画面：人物の写真の右に、縦書きの見出し。下に2枚 */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start;padding:8px 20px 0}
+.hero h1{font-size:clamp(2rem,10.26vw,2.5rem);line-height:1.55;letter-spacing:.1em}
+.hero-ph2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:16px 20px 0}
+.hero-b{padding:32px 20px 0}
+.hero-b .btn{margin-top:32px}
+.hero-b .note{margin-top:32px}
+.hero-tel{margin-top:8px;font-size:.875rem;line-height:1.75;color:var(--sub);text-align:center}
+.hero-tel a{display:inline-flex;align-items:center;min-height:44px;font-family:var(--mincho);font-weight:700;font-size:1.25rem;letter-spacing:.04em;color:var(--navy)}
+
+/* 社長の言葉 */
+.boss h2{font-family:var(--gothic);font-weight:400;font-size:.875rem;line-height:1.75;letter-spacing:.1em;color:var(--sub)}
+.boss blockquote{margin:16px 0 0;font-family:var(--mincho);font-weight:700;font-size:1.5rem;line-height:2;letter-spacing:.08em;color:var(--navy)}
+.boss-by{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:24px}
+.boss-by .ph{flex:none;width:64px;height:64px;border-radius:50%}
+.boss-by p{font-size:.875rem;line-height:1.75;color:var(--sub);text-align:left}
+
+/* 仕事内容・働く人 */
+.work{margin-top:48px}
+.sec-lead+.work{margin-top:32px}
+.work h3{margin-top:16px}
+.work p{margin-top:8px}
+.voice{margin:48px 0 0}
+h2+.voice{margin-top:32px}
+.voice blockquote{margin:16px 0 0;font-family:var(--mincho);font-weight:700;font-size:1.25rem;line-height:1.9;letter-spacing:.08em;color:var(--navy);text-wrap:balance}
+.voice figcaption{margin-top:8px;font-size:.875rem;line-height:1.75;color:var(--sub)}
+
+/* 1日の流れ。若葉の緑は、この印だけ */
+.tl{margin:32px 0 0;padding:0;list-style:none}
+.tl li{display:grid;grid-template-columns:4.5em 16px 1fr;gap:0 12px}
+.tl time{font-family:var(--mincho);font-weight:700;font-size:1.25rem;line-height:1.6;color:var(--sub);text-align:right;white-space:nowrap}
+.tl i{display:flex;flex-direction:column;align-items:center}
+.tl i::before{content:"";flex:none;width:12px;height:12px;margin-top:10px;border-radius:50%;background:var(--leaf)}
+.tl i::after{content:"";flex:1;width:1px;background:var(--line)}
+.tl li:last-child i::after{display:none}
+.tl div{padding-bottom:32px}
+.tl li:last-child div{padding-bottom:0}
+.tl b{display:block;color:var(--navy)}
+.tl p{color:var(--sub)}
+
+/* 表・質問 */
+.spec{width:100%;margin-top:32px;border-collapse:collapse}
+.spec th{width:6.5em;padding:16px 8px 16px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-weight:400;font-size:.875rem;line-height:1.75;letter-spacing:.08em;color:var(--sub)}
+.spec td{padding:16px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.75}
+.sec>.note{margin-top:24px}
+.jobs-lb{margin-top:32px;font-size:.875rem;line-height:1.75;color:var(--sub);text-align:center}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:8px}
+.jobs .btn{min-height:48px;padding:8px;letter-spacing:.04em}
+.faq{margin-top:32px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{min-height:44px;padding:24px 40px 24px 0;font-family:var(--mincho);font-weight:700;line-height:1.6;letter-spacing:.08em;color:var(--navy)}
+.faq details p{padding:0 0 24px}
+
+/* 応募：角の丸い藍の面 */
+.entry{margin:64px 12px;padding:48px 20px 24px;border-radius:16px;background:var(--navy);color:var(--on-navy)}
+.entry :focus-visible{outline-color:#fff}
+.entry h2{color:#fff}
+.entry p{margin-top:16px;text-align:center}
+.entry-acts{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:32px}
+.form{margin-top:32px;padding:8px 20px 24px;border-radius:8px;background:#fff;color:var(--text)}
+.form :focus-visible{outline-color:var(--navy)}
+.form label{display:block}
+.form label span{display:block;margin:16px 0 8px;font-size:.875rem;line-height:1.75;color:var(--sub)}
+.form input,.form textarea{border:1px solid var(--edge);border-radius:8px;background:#fff;color:var(--text)}
+.form .btn{margin-top:24px}
+
+footer{padding:32px 20px;border-top:1px solid var(--line);text-align:center}
+footer .fbrand{font-family:var(--mincho);font-weight:800;font-size:1.25rem;line-height:1.5;letter-spacing:.1em;color:var(--navy)}
+footer p+p{margin-top:8px;font-size:.875rem;line-height:1.75;color:var(--sub)}
+
+/* 下部固定バー */
+.bar{gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -1px 2px rgb(27 42 78/.06),0 -4px 12px rgb(27 42 78/.08)}
+.bar .btn{flex:1;min-height:48px;padding:8px}
+.bar .btn-main{flex:1.4}
+</style></head><body>
+<a class="skip" href="#main">本文へ移動</a>
+<div class="mock"><a href="pattern-a-sp.html">案A</a><a class="on" href="pattern-b-sp.html">案B</a><a href="pattern-c-sp.html">案C</a><a href="pattern-b-tsuchi.html">PC版</a><button type="button" id="recToggle" aria-pressed="false">募集を止めた時の表示</button></div>
+<header class="hd"><a class="brand" href="pattern-b-sp.html"><b>創園</b></a><button class="mbtn" type="button" data-menu="open" aria-haspopup="dialog">メニュー</button></header>
+<dialog class="menu" id="menu" aria-label="メニュー">
+<div class="menu-top"><button class="mbtn" type="button" data-menu="close">閉じる</button></div>
+<nav aria-label="ページ内"><a class="lk" href="#works">仕事内容</a><a class="lk" href="#people">働く人</a><a class="lk" href="#flow">1日の流れ</a><a class="lk" href="#recruit">募集要項</a><a class="lk" href="#company">会社概要</a></nav>
+<a class="btn" href="#entry" data-open>応募する</a><a class="btn btn-ghost" href="tel:0439874055">電話をかける 0439-87-4055</a>
+</dialog>
+
+<main id="main">
+<div class="hero">
+<div class="ph" style="aspect-ratio:1/2"><span class="ph-label">写真：人物・縦位置（先輩の横顔）</span></div>
+<h1 class="tate">土に近い仕事を、<br>誇りに。</h1>
 </div>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px 20px 0">
+<div class="hero-ph2">
 <div class="ph" style="aspect-ratio:4/3"><span class="ph-label">手元・道具</span></div>
 <div class="ph" style="aspect-ratio:4/3"><span class="ph-label">休憩・談笑</span></div>
 </div>
-<div style="padding:32px 20px 0">
+<div class="hero-b">
 <p>千葉県富津市の造園・土木の会社、創園です。庭をつくり、緑地を整え、道を直す。未経験から、職人になれます。</p>
-<a class="btn" href="#entry" data-open style="margin-top:28px">応募する</a>
-<a class="btn btn-ghost" href="#entry" data-open style="margin-top:10px">LINEで聞く</a>
-<p class="note" data-closed style="margin-top:28px">現在、募集していません。<br>次の募集はこのページでお知らせします。</p>
+<div data-open><a class="btn" href="#entry">応募する</a><p class="hero-tel">電話でも。<a href="tel:0439874055">0439-87-4055</a></p></div>
+<p class="note" data-closed>現在、募集していません。<br>次の募集はこのページでお知らせします。</p>
 </div>
 
-<section class="sec" style="text-align:center">
-<p class="eyebrow io">社長の言葉</p>
-<p class="q io" style="font-size:24px;line-height:2;margin-top:22px">「（社長の言葉が<br>入ります）」</p>
-<div class="io" style="display:flex;align-items:center;justify-content:center;gap:14px;margin-top:26px">
-<div class="ph" style="width:64px;height:64px;border-radius:50%;flex:none"></div>
-<p style="font-size:13px;color:#4F5D80;text-align:left;line-height:1.7">創園有限会社 代表<br>小柴 安志</p>
+<section class="sec boss center">
+<h2>社長の言葉</h2>
+<blockquote data-reveal="rise">「（社長の言葉が入ります）」</blockquote>
+<div class="boss-by">
+<div class="ph"></div>
+<p>創園有限会社 代表<br>小柴 安志</p>
 </div>
 </section>
 
-<section class="sec" id="works" style="padding-top:0">
-<p class="eyebrow io">仕事内容</p>
-<h2 class="io" style="margin-top:12px">庭から、<br>高速道路まで。</h2>
-<p class="io" style="margin-top:16px;text-align:center;font-size:15px;color:#454C60">小さな会社ですが、現場の幅は広い。</p>
-<div class="card io" style="margin-top:36px"><div class="ph" style="aspect-ratio:16/9"><span class="ph-label">仕上がり・庭</span></div><div style="padding:20px"><h3 style="font-size:21px">庭の仕事</h3><p style="margin-top:6px;font-size:15px">個人のお宅の庭づくりと手入れ。季節と植物を相手にする仕事です。</p></div></div>
-<div class="card io" style="margin-top:16px"><div class="ph" style="aspect-ratio:16/9"><span class="ph-label">緑地管理・作業中</span></div><div style="padding:20px"><h3 style="font-size:21px">緑地の管理</h3><p style="margin-top:6px;font-size:15px">会社や施設の緑を、年間を通して整えます。</p></div></div>
-<div class="card io" style="margin-top:16px"><div class="ph" style="aspect-ratio:16/9"><span class="ph-label">公共工事・現場引き</span></div><div style="padding:20px"><h3 style="font-size:21px">公共の土木</h3><p style="margin-top:6px;font-size:15px">市や県の工事を、確かな施工で。</p></div></div>
-<div class="card io" style="margin-top:16px"><div class="ph" style="aspect-ratio:16/9"><span class="ph-label">高速道路の維持管理現場</span></div><div style="padding:20px"><h3 style="font-size:21px">高速道路の維持</h3><p style="margin-top:6px;font-size:15px">大きな現場も任されています。</p></div></div>
+<section class="sec pt0" id="works">
+<h2 data-reveal="rise">仕事内容</h2>
+<p class="sec-lead center">庭から、高速道路まで。小さな会社ですが、現場の幅は広い。</p>
+<div class="work"><div class="ph" style="aspect-ratio:4/3" data-reveal="image"><span class="ph-label">仕上がり・庭</span></div><h3>庭の仕事</h3><p>個人のお宅の庭づくりと手入れ。剪定、植栽、石や垣根。季節と植物を相手にする、息の長い仕事です。</p></div>
+<div class="work"><div class="ph" style="aspect-ratio:4/3"><span class="ph-label">緑地管理・作業中</span></div><h3>緑地の管理</h3><p>会社や施設の緑を、年間を通して整えます。決まったお客さまと長く付き合う仕事です。</p></div>
+<div class="work"><div class="ph" style="aspect-ratio:4/3"><span class="ph-label">公共工事・現場引き</span></div><h3>公共の土木</h3><p>市や県の工事を、確かな施工で。図面どおりに、安全に、期日までに。</p></div>
+<div class="work"><div class="ph" style="aspect-ratio:4/3"><span class="ph-label">高速道路の維持管理現場</span></div><h3>高速道路の維持</h3><p>高速道路の緑地まわりの維持管理。大きな現場も任されています。</p></div>
 </section>
 
-<section class="sec" id="people" style="background:#F3F5F9">
-<p class="eyebrow io">働く人</p>
-<h2 class="io" style="margin-top:12px">先輩の声</h2>
-<div class="ph io" style="aspect-ratio:5/4;margin-top:36px"><span class="ph-label">先輩A・作業中の手元</span></div>
-<p class="q io" style="font-size:22px;line-height:1.9;margin-top:20px">「手に職がつくと、景色の見え方が変わる。」</p>
-<p class="io" style="margin-top:8px;font-size:13px;color:#4F5D80">造園（氏名）入社◯年目</p>
-<div class="ph io" style="aspect-ratio:5/4;margin-top:48px"><span class="ph-label">先輩B・現場で</span></div>
-<p class="q io" style="font-size:22px;line-height:1.9;margin-top:20px">「未経験で入って、いまは現場を任されている。」</p>
-<p class="io" style="margin-top:8px;font-size:13px;color:#4F5D80">土木（氏名）入社◯年目</p>
+<section class="sec tint" id="people">
+<h2 data-reveal="rise">働く人</h2>
+<figure class="voice">
+<div class="ph" style="aspect-ratio:4/3" data-reveal="image"><span class="ph-label">先輩A・作業中の手元</span></div>
+<blockquote>「手に職がつくと、景色の見え方が変わる。」</blockquote>
+<figcaption>造園（氏名）入社◯年目</figcaption>
+</figure>
+<figure class="voice">
+<div class="ph" style="aspect-ratio:4/3"><span class="ph-label">先輩B・現場で</span></div>
+<blockquote>「未経験で入って、いまは現場を任されている。」</blockquote>
+<figcaption>土木（氏名）入社◯年目</figcaption>
+</figure>
 <p class="kari">※先輩の声は仮の文です。取材後に差し替えます。</p>
 </section>
 
 <section class="sec" id="flow">
-<p class="eyebrow io">1日の流れ</p>
-<h2 class="io" style="margin-top:12px">朝から、夕方まで。</h2>
-<div style="margin-top:36px">
-<div class="tl io"><b>7:30</b><i></i><div><p style="font-weight:700;color:#1B2A4E">会社に集合・朝礼</p><p style="font-size:14px;color:#5A6480">道具と段取りの確認。</p></div></div>
-<div class="tl io"><b>8:00</b><i></i><div><p style="font-weight:700;color:#1B2A4E">現場で作業開始</p><p style="font-size:14px;color:#5A6480">先輩と組んで、補助作業から。</p></div></div>
-<div class="tl io"><b>12:00</b><i></i><div><p style="font-weight:700;color:#1B2A4E">昼休み</p></div></div>
-<div class="tl io"><b>13:00</b><i></i><div><p style="font-weight:700;color:#1B2A4E">午後の作業</p></div></div>
-<div class="tl last io"><b>17:00</b><i></i><div style="padding-bottom:0"><p style="font-weight:700;color:#1B2A4E">片付け・解散</p></div></div>
-</div>
+<h2 data-reveal="rise">1日の流れ</h2>
+<p class="sec-lead center">朝から、夕方まで。季節で多少変わりますが、だいたいこの流れです。</p>
+<ol class="tl">
+<li><time>7:30</time><i></i><div><b>会社に集合・朝礼</b><p>道具と段取りの確認。</p></div></li>
+<li><time>8:00</time><i></i><div><b>現場で作業開始</b><p>先輩と組んで、補助作業から。</p></div></li>
+<li><time>12:00</time><i></i><div><b>昼休み</b></div></li>
+<li><time>13:00</time><i></i><div><b>午後の作業</b></div></li>
+<li><time>17:00</time><i></i><div><b>片付け・解散</b></div></li>
+</ol>
 <p class="kari">※時刻と内容は仮です。確認後に差し替えます。</p>
 </section>
 
-<section class="sec" id="recruit" style="padding-top:0">
-<p class="eyebrow io">採用情報</p>
-<h2 class="io" style="margin-top:12px">募集要項</h2>
-<p class="note" data-closed style="margin-top:24px">現在、募集していません。</p>
-<table class="spec io" style="margin-top:28px">
-<tr><th>職種</th><td>※後日確定</td></tr>
-<tr><th>雇用形態</th><td>※後日確定</td></tr>
-<tr><th>給与</th><td>※後日確定</td></tr>
-<tr><th>勤務時間</th><td>※後日確定</td></tr>
-<tr><th>休日</th><td>※後日確定</td></tr>
-<tr><th>待遇</th><td>※後日確定</td></tr>
-<tr><th>経験</th><td>未経験可</td></tr>
-<tr><th>勤務地</th><td>富津市および近隣の現場</td></tr>
+<section class="sec pt0" id="recruit">
+<h2 data-reveal="rise">募集要項</h2>
+<p class="sec-lead center">条件は表で明示します。未経験の方も歓迎です。分からないことは、LINEか電話で聞いてください。</p>
+<p class="note" data-closed>現在、募集していません。</p>
+<table class="spec">
+<tr><th scope="row">職種</th><td>※後日確定</td></tr>
+<tr><th scope="row">雇用形態</th><td>※後日確定</td></tr>
+<tr><th scope="row">給与</th><td>※後日確定</td></tr>
+<tr><th scope="row">勤務時間</th><td>※後日確定</td></tr>
+<tr><th scope="row">休日</th><td>※後日確定</td></tr>
+<tr><th scope="row">待遇</th><td>※後日確定</td></tr>
+<tr><th scope="row">経験</th><td>未経験可</td></tr>
+<tr><th scope="row">勤務地</th><td>富津市および近隣の現場</td></tr>
 </table>
-<p style="margin-top:28px;font-size:14px;color:#4F5D80;text-align:center">求人サイトでも見られます</p>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px"><a class="btn btn-ghost" href="#recruit" style="font-size:14px;padding:14px 4px;letter-spacing:.04em">Indeedで見る</a><a class="btn btn-ghost" href="#recruit" style="font-size:14px;padding:14px 4px;letter-spacing:.04em">ハローワークで見る</a></div>
+<p class="jobs-lb">求人サイトでも見られます</p>
+<div class="jobs"><a class="btn btn-ghost" href="#recruit">Indeedで見る</a><a class="btn btn-ghost" href="#recruit">ハローワークで見る</a></div>
 </section>
 
-<section class="sec" style="padding-top:0">
-<p class="eyebrow io">よくある質問</p>
-<h2 class="io" style="margin-top:12px">不安に、先に答えます。</h2>
-<div style="margin-top:28px;border-top:1px solid #D9DEE8">
+<section class="sec pt0">
+<h2 data-reveal="rise">よくある質問</h2>
+<div class="faq">
 <details><summary>未経験でも大丈夫ですか？</summary><p>（回答が入ります）</p></details>
 <details><summary>体力に自信がありません。</summary><p>（回答が入ります）</p></details>
 <details><summary>資格は取れますか？</summary><p>（回答が入ります）</p></details>
@@ -135,41 +223,42 @@ label span{display:block;font-size:14px;color:#4F5D80;margin:14px 0 6px}
 </div>
 </section>
 
-<section class="sec" id="company" style="background:#F3F5F9">
-<p class="eyebrow io">会社概要</p>
-<h2 class="io" style="margin-top:12px">会社のこと。</h2>
-<table class="spec io" style="margin-top:28px">
-<tr><th>会社名</th><td>創園有限会社</td></tr>
-<tr><th>代表者</th><td>小柴 安志</td></tr>
-<tr><th>所在地</th><td>千葉県富津市西川968</td></tr>
-<tr><th>電話</th><td><a href="tel:0439874055">0439-87-4055</a></td></tr>
-<tr><th>許可</th><td>千葉県知事許可 第045009号</td></tr>
-<tr><th>資本金</th><td>300万円</td></tr>
-<tr><th>業務</th><td>造園工事／土木工事／とび・土工工事</td></tr>
+<section class="sec tint" id="company">
+<h2 data-reveal="rise">会社概要</h2>
+<table class="spec">
+<tr><th scope="row">会社名</th><td>創園有限会社</td></tr>
+<tr><th scope="row">代表者</th><td>小柴 安志</td></tr>
+<tr><th scope="row">所在地</th><td>千葉県富津市西川968</td></tr>
+<tr><th scope="row">電話</th><td><a href="tel:0439874055">0439-87-4055</a></td></tr>
+<tr><th scope="row">建設業許可</th><td>千葉県知事許可 第045009号</td></tr>
+<tr><th scope="row">資本金</th><td>300万円</td></tr>
+<tr><th scope="row">業務内容</th><td>造園工事／土木工事／とび・土工工事</td></tr>
 </table>
 </section>
 
-<section id="entry" style="margin:56px 14px;background:#1B2A4E;border-radius:16px;padding:52px 20px 28px;text-align:center">
-<p class="eyebrow" style="color:#AEB8D2">応募・お問い合わせ</p>
-<h2 style="color:#fff;margin-top:14px" data-open>まず、話を聞くだけでも。</h2>
-<h2 style="color:#fff;margin-top:14px" data-closed>現在、募集していません。</h2>
-<p style="margin-top:14px;color:#DDE3F0;font-size:15px" data-closed>次の募集はこのページでお知らせします。お問い合わせは電話で受け付けています。</p>
-<a class="btn" href="#entry" data-open style="margin-top:28px;background:#fff;color:#1B2A4E;border-color:#fff">LINEで聞く</a>
-<a class="btn" href="tel:0439874055" style="margin-top:10px;background:transparent;border-color:#6F7DA3">電話する 0439-87-4055</a>
-<form data-open style="margin-top:28px;background:#fff;border-radius:12px;padding:8px 18px 22px;text-align:left" onsubmit="return false">
-<label><span>お名前</span><input type="text" autocomplete="name"></label>
-<label><span>電話番号</span><input type="tel" autocomplete="tel"></label>
-<label><span>ひとこと（空欄でも送れます）</span><textarea rows="3"></textarea></label>
-<button class="btn blk" type="submit" style="margin-top:20px;font-family:inherit;cursor:pointer">送る</button>
+<div class="entry" id="entry">
+<h2 data-open data-reveal="rise">まず、話を聞くだけでも。</h2>
+<h2 data-closed>現在、募集していません。</h2>
+<p data-closed>次の募集はこのページでお知らせします。お問い合わせは電話で受け付けています。</p>
+<div class="entry-acts">
+<a class="btn btn-white" href="#entry" data-open>LINEで聞く</a>
+<a class="btn btn-onNavy" href="tel:0439874055">電話をかける 0439-87-4055</a>
+</div>
+<form class="form" data-open onsubmit="return false">
+<label><span>お名前</span><input type="text" name="name" autocomplete="name"></label>
+<label><span>電話番号</span><input type="tel" name="tel" autocomplete="tel" inputmode="tel"></label>
+<label><span>ひとこと（空欄でも送れます）</span><textarea name="message" rows="3"></textarea></label>
+<button class="btn blk" type="submit">フォームで送る</button>
 </form>
-</section>
+</div>
+</main>
 
-<footer style="border-top:1px solid #D9DEE8;padding:32px 20px;text-align:center;font-size:13px;color:#4F5D80;line-height:1.9">
-<p style="font-family:'Kaisei Tokumin',serif;font-weight:800;font-size:22px;letter-spacing:.18em;color:#1B2A4E">創園</p>
-<p style="margin-top:8px">創園有限会社／千葉県富津市西川968<br>建設業許可 千葉県知事 第045009号</p>
+<footer>
+<p class="fbrand">創園</p>
+<p>創園有限会社／千葉県富津市西川968<br>建設業許可 千葉県知事 第045009号</p>
 </footer>
 
-<div class="bar" data-open><a class="btn btn-ghost" href="tel:0439874055">電話する</a><a class="btn" href="#entry" style="flex:1.4">応募する</a></div>
-<div class="bar" data-closed><span class="btn" style="background:#E9EDF3;border-color:#E9EDF3;color:#454C60">現在募集していません</span></div>
-<script src="pattern-sp.js"></script>
+<div class="bar" data-open><a class="btn btn-ghost" href="tel:0439874055">電話をかける</a><a class="btn btn-main" href="#entry">応募する</a></div>
+<div class="bar" data-closed><span class="btn btn-off">現在募集していません</span></div>
+<script src="pattern.js"></script>
 </body></html>

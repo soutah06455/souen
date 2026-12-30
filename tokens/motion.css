@@ -1,0 +1,8 @@
+/* 動きの値。tokens.json には動きの欄が無いため、ここに手で書く。時間は6種、緩急は5種＋等速、この中からだけ選ぶ */
+:root{
+--dur-press:100ms;/* @kind other */--dur-hover:150ms;/* @kind other */--dur-exit:200ms;/* @kind other */--dur-enter:300ms;/* @kind other */--dur-reveal:600ms;/* @kind other */--dur-hero:900ms;/* @kind other */
+--ease-enter:cubic-bezier(0,0,0,1);/* @kind other */--ease-exit:cubic-bezier(.3,0,1,1);/* @kind other */--ease-move:cubic-bezier(.2,0,0,1);/* @kind other */--ease-reveal:cubic-bezier(.16,1,.3,1);/* @kind other */--ease-inout:cubic-bezier(.65,0,.35,1);/* @kind other */
+--move-s:8px;/* @kind other */--move-m:24px;/* @kind other */--stagger:80ms;/* @kind other */
+}
+/* 動きを減らす設定：出現は短いフェードだけにする（移動は各所の no-preference で外す） */
+@media (prefers-reduced-motion:reduce){:root{--dur-reveal:200ms;--dur-hero:200ms;--stagger:0ms}}

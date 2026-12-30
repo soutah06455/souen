@@ -1,37 +1,101 @@
-header.site{display:flex;align-items:center;justify-content:space-between;padding:22px 48px;background:var(--surface-page)}
-.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none}
-.brand b{font-family:var(--font-display);font-weight:800;font-size:28px;letter-spacing:.14em;color:var(--ink)}
-.brand span{font-size:11px;letter-spacing:.24em;color:var(--text-muted)}
-nav.site{display:flex;align-items:center;gap:32px}
-nav.site a{font-size:15px;letter-spacing:.08em;color:var(--ink);text-decoration:none}
-nav.site a:hover{color:var(--link)}
-nav.site a.btn-primary,header.site a.btn-primary,footer.site a.btn-primary{color:var(--cta-text)}
-nav.site a.btn-primary:hover,header.site a.btn-primary:hover,footer.site a.btn-primary:hover{color:var(--cta-text)}
-.btn{display:inline-block;box-sizing:border-box;font-family:var(--font-body);font-weight:500;letter-spacing:.06em;line-height:1.4;cursor:pointer;text-decoration:none;text-align:center;padding:12px 30px;font-size:15px;transition:background .25s,color .25s,border-color .25s}
+/* 案A（緑と白）の共通部品。値は styles.css のトークン。案A のトップ（PC／スマホ）と、募集要項の見本が読み込む */
+
+/* ヘッダー */
+header.site{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 48px;background:var(--surface-page)}
+.brand{display:flex;align-items:baseline;gap:12px;padding-block:4px;text-decoration:none}
+.brand b{font-family:var(--font-display);font-weight:700;font-size:var(--fs-h3);line-height:1.5;letter-spacing:var(--ls-wide);color:var(--ink)}
+.brand span{font-size:var(--fs-caption);letter-spacing:var(--ls-wide);color:var(--text-muted)}
+nav.site{display:flex;align-items:center;gap:24px}
+nav.site a:not(.btn){display:inline-flex;align-items:center;min-height:44px;padding-inline:4px;font-size:var(--fs-small);letter-spacing:.08em;color:var(--ink);text-decoration:none}
+
+/* ボタン。丸は「応募する」「LINEで聞く」だけ。電話は墨の四角 */
+.btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:48px;padding:8px 32px;font-family:var(--font-body);font-weight:700;font-size:var(--fs-body);line-height:1.4;letter-spacing:.06em;white-space:nowrap;text-align:center;text-decoration:none;cursor:pointer;transition:background-color var(--dur-hover) var(--ease-move),color var(--dur-hover) var(--ease-move),border-color var(--dur-hover) var(--ease-move),scale var(--dur-press) var(--ease-move)}
+.btn-lg{min-height:56px;padding:8px 40px}
 .btn-primary{background:var(--cta);color:var(--cta-text);border:1px solid var(--cta);border-radius:var(--radius-pill)}
-.btn-primary:hover{background:var(--cta-hover);color:var(--cta-text)}
-.btn-tel{background:var(--tel);color:#fff;border:1px solid var(--tel);border-radius:var(--radius-sm)}
-.btn-tel:hover{background:#000000;color:#fff}
+.btn-line{background:var(--white);color:var(--green-900);border:1px solid var(--green-900);border-radius:var(--radius-pill)}
+.btn-tel{background:var(--tel);color:var(--text-on-dark);border:1px solid var(--tel);border-radius:var(--radius-sm)}
 .btn-secondary{background:transparent;color:var(--ink);border:1px solid var(--line-strong);border-radius:var(--radius-sm)}
+.btn-white{background:var(--white);color:var(--green-950);border:1px solid var(--white);border-radius:var(--radius-pill)}
+.btn-onDeep{background:transparent;color:var(--text-on-dark);border:1px solid var(--green-300);border-radius:var(--radius-sm)}
+.btn-off{background:var(--stone-150);color:var(--stone-700);border:1px solid var(--stone-150);border-radius:var(--radius-sm);cursor:default}
+.blk{display:flex;width:100%;padding-inline:16px}
+@media (hover:hover) and (pointer:fine){
+nav.site a:not(.btn):hover{color:var(--link)}
+.btn-primary:hover{background:var(--cta-hover);border-color:var(--cta-hover);color:var(--cta-text)}
+.btn-line:hover{background:var(--green-100);color:var(--green-950)}
+.btn-tel:hover{background:#000;color:var(--text-on-dark)}
 .btn-secondary:hover{border-color:var(--ink);color:var(--ink)}
-.btn-lg{padding:16px 44px;font-size:17px}
-.ph{background:repeating-linear-gradient(-45deg,var(--stone-150) 0 10px,var(--stone-100) 10px 20px);border:1px solid var(--line);position:relative;display:flex;align-items:center;justify-content:center}
-.ph-label{background:var(--ink);color:var(--text-on-dark);font-size:12px;letter-spacing:.12em;padding:5px 12px}
+.btn-white:hover{background:var(--green-100);border-color:var(--green-100);color:var(--green-950)}
+.btn-onDeep:hover{border-color:var(--text-on-dark);color:var(--text-on-dark)}
+}
+@media (prefers-reduced-motion:no-preference){a.btn:active,button.btn:active{scale:.97}}
+
+/* 写真の場所（撮影前）。斜線の枠と、撮る内容のラベル */
+.ph{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;overflow:clip;background:repeating-linear-gradient(-45deg,var(--stone-150) 0 10px,var(--stone-100) 10px 20px);border:1px solid var(--line)}
+.ph-label{position:relative;z-index:1;margin:8px;padding:4px 12px;background:var(--ink);color:var(--text-on-dark);font-size:var(--fs-caption);line-height:1.5;letter-spacing:.08em;text-align:center}
+.phd{background:repeating-linear-gradient(-45deg,#0d3423 0 10px,var(--green-900) 10px 20px);border:0}
+
+/* 見出し。節の名前をそのまま書き、前に黄の印、下に墨の線 */
+.h-rule{display:inline-block;padding-bottom:12px;border-bottom:var(--border-rule)}
+.mk::before{content:"";display:inline-block;inline-size:12px;block-size:12px;margin-inline-end:16px;background:var(--accent-strong);vertical-align:.22em}
+.label{font-size:var(--fs-small);line-height:var(--lh-tight);letter-spacing:var(--ls-wide);color:var(--text-muted)}
+.label.mk::before{inline-size:10px;block-size:10px;margin-inline-end:12px;vertical-align:0}
 .eyebrow{font-size:var(--fs-small);letter-spacing:var(--ls-wide);color:var(--text-muted);margin:0}
-.h-rule{display:inline-block;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+
+/* 表（募集要項・会社概要） */
 .spec{border-collapse:collapse;width:100%}
-.spec th{text-align:left;vertical-align:top;padding:18px 12px 18px 0;border-bottom:1px solid var(--line);width:8em;font-weight:400;color:var(--text-muted);font-size:var(--fs-small);letter-spacing:.08em;white-space:nowrap}
-.spec td{text-align:left;vertical-align:top;padding:18px 0;border-bottom:1px solid var(--line);font-size:var(--fs-body);line-height:var(--lh-tight)}
-.tag{display:inline-block;font-size:13px;letter-spacing:.08em;padding:4px 12px;border-radius:var(--radius-sm);background:var(--green-100);color:var(--green-900)}
+.spec th{width:8em;padding:16px 16px 16px 0;border-bottom:var(--border-hair);text-align:left;vertical-align:top;font-weight:400;font-size:var(--fs-small);line-height:var(--lh-tight);letter-spacing:.08em;color:var(--text-muted);white-space:nowrap}
+.spec td{padding:16px 0;border-bottom:var(--border-hair);text-align:left;vertical-align:top;font-size:var(--fs-body);line-height:var(--lh-tight)}
+
+/* タグ */
+.tag{display:inline-block;padding:4px 12px;border-radius:var(--radius-sm);background:var(--green-100);color:var(--green-900);font-size:var(--fs-small);line-height:var(--lh-tight);letter-spacing:.08em}
 .tag.earth{background:var(--earth-100);color:var(--earth-700)}
-.tag.neutral{background:var(--stone-100);color:var(--stone-700);border:1px solid var(--line)}
-footer.site{background:var(--green-950);color:var(--text-on-dark);padding:64px 48px 40px}
-footer.site .fbrand{font-family:var(--font-display);font-weight:800;font-size:26px;letter-spacing:.14em;margin:0}
-footer.site p{font-size:14px;line-height:2;color:var(--green-300);margin:0}
+.tag.neutral{background:var(--stone-100);color:var(--stone-700);border:var(--border-hair)}
+
+/* 注記と、お知らせ */
+.kari{font-size:var(--fs-small);line-height:var(--lh-tight);color:var(--text-muted)}
+.note{padding:16px;background:var(--surface-tint);color:var(--ink);font-weight:700;line-height:var(--lh-tight)}
+
+/* 1日の流れ */
+.tl{margin:0;padding:0;list-style:none}
+.tl li{display:grid;grid-template-columns:5.5em 1fr;gap:16px;padding:24px 0;border-bottom:var(--border-hair)}
+.tl li:last-child{border-bottom:0}
+.tl time{font-family:var(--font-display);font-weight:700;font-size:var(--fs-h3);line-height:1.35;color:var(--green-700);white-space:nowrap}
+.tl b{display:block;color:var(--ink)}
+.tl p{color:var(--text-muted)}
+
+/* 働く人（暗幕の上） */
+.deep{background:var(--surface-deep);color:var(--green-100)}
+.deep h2{color:var(--text-on-dark)}
+.deep .h-rule{border-bottom-color:var(--text-on-dark)}
+.deep .kari,.deep .label{color:var(--green-300)}
+.deep :focus-visible{outline-color:var(--text-on-dark)}
+.voice{margin:0}
+.voice blockquote{margin:24px 0 0;text-wrap:balance;font-family:var(--font-display);font-weight:700;font-size:var(--fs-h3);line-height:1.7;letter-spacing:var(--ls-heading);color:var(--text-on-dark)}
+.voice figcaption{margin-top:12px;font-size:var(--fs-small);line-height:var(--lh-tight);color:var(--green-300)}
+
+/* よくある質問（開閉） */
+.faq{border-top:var(--border-hair)}
+.faq details{border-bottom:var(--border-hair)}
+.faq summary{min-height:44px;padding:24px 48px 24px 0;font-weight:700;line-height:1.6;color:var(--ink)}
+.faq details p{max-width:var(--measure);padding:0 0 24px}
+
+/* フォーム */
+.form{padding:8px 24px 24px;background:var(--white);color:var(--text-body)}
+.form label{display:block}
+.form label span{display:block;margin:16px 0 8px;font-size:var(--fs-small);line-height:var(--lh-tight);color:var(--text-muted)}
+.form input,.form textarea{border:var(--border-strong);background:var(--white);color:var(--text-body)}
+.form :focus-visible{outline-color:var(--focus)}
+.form .btn{margin-top:24px}
+
+/* フッター */
+footer.site{padding:64px 48px 40px;background:var(--green-950);color:var(--text-on-dark)}
+footer.site p{margin:0;font-size:var(--fs-small);line-height:2;color:var(--green-300)}
+footer.site .fbrand{font-family:var(--font-display);font-weight:700;font-size:var(--fs-h3);line-height:1.5;letter-spacing:var(--ls-wide);color:var(--text-on-dark)}
 footer.site a{color:var(--text-on-dark)}
-.applybar{position:fixed;left:0;right:0;bottom:0;z-index:100;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:var(--shadow-bar)}
-.applybar .btn{flex:1;padding:13px 8px}
+footer.site :focus-visible{outline-color:var(--text-on-dark)}
+
+/* 下部固定の応募バー（スマホ） */
+.applybar{position:fixed;left:0;right:0;bottom:0;z-index:100;display:flex;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--white);box-shadow:var(--shadow-bar)}
+.applybar .btn{flex:1;padding:8px}
 .applybar .btn-primary{flex:1.4}
-@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.rv{animation:reveal var(--dur) var(--ease-out) both}
-.rv2{animation-delay:.12s}.rv3{animation-delay:.24s}
