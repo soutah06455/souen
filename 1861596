@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>創園 ホームページ｜制作確認用ページ</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{padding:0 var(--gutter)}
+main{max-width:760px;margin:0 auto;padding:var(--space-8) 0 var(--space-9)}
+h1{font-size:1.75rem;line-height:var(--lh-heading)}
+.lead{margin-top:var(--space-4)}
+h2{margin:var(--space-8) 0 0;padding-bottom:var(--space-3);border-bottom:var(--border-rule);font-size:var(--fs-h4)}
+.row{display:flex;flex-wrap:wrap;gap:var(--space-3) var(--space-5);align-items:center;justify-content:space-between;padding:var(--space-4) 0;border-bottom:var(--border-hair)}
+.row .name{font-weight:700;font-size:var(--fs-h4);line-height:var(--lh-heading);color:var(--ink)}
+.row .desc{display:block;margin-top:var(--space-1);font-weight:400;font-size:var(--fs-small);line-height:var(--lh-tight);color:var(--text-muted)}
+.links{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.links a{display:inline-flex;align-items:center;min-height:48px;padding:var(--space-2) var(--space-5);border:1px solid var(--ink);color:var(--ink);font-weight:700;line-height:1.4;text-decoration:none}
+.row.main .links a{border-color:var(--cta);background:var(--cta);color:var(--cta-text)}
+.soon{font-size:var(--fs-small);line-height:var(--lh-tight);color:var(--text-muted)}
+.pick{display:inline-block;margin-left:var(--space-3);padding:var(--space-1) var(--space-3);background:var(--green-100);color:var(--green-900);font-size:var(--fs-small);line-height:var(--lh-tight);vertical-align:2px}
+.notes{margin-top:var(--space-7);padding:var(--space-5);background:var(--surface-tint);font-size:var(--fs-small);line-height:var(--lh-tight)}
+.notes p+p{margin-top:var(--space-2)}
+@media (hover:hover){.links a:hover{background:var(--surface-tint);color:var(--ink)}.row.main .links a:hover{border-color:var(--cta-hover);background:var(--cta-hover);color:var(--cta-text)}}
+@media (min-width:720px){body{padding:0 var(--gutter-lg)}h1{font-size:var(--fs-h2)}}
+</style>
+</head>
+<body>
+<main>
+<h1>創園 ホームページ<br>制作確認用ページ</h1>
+<p class="lead">2026年12月30日時点の、制作途中のものです。トップページのデザインを3案ご用意しました。</p>
+<p class="lead">3案とも、見た目を比べやすいように、6ページ分の内容を1ページに並べています。案が決まったら、トップと5つのページに分けて、1ページずつデザインします。</p>
+
+<h2>トップページの3案</h2>
+<div class="row main">
+<span class="name">案A 緑と白<span class="pick">おすすめ</span><span class="desc">白地に濃い緑、太いゴシックの大見出し</span></span>
+<span class="links"><a href="pattern-a-tokiwa.html">パソコン版</a><a href="pattern-a-sp.html">スマホ版</a></span>
+</div>
+<div class="row">
+<span class="name">案B 藍と白<span class="desc">藍と白、縦書きの明朝見出しと人物</span></span>
+<span class="links"><a href="pattern-b-tsuchi.html">パソコン版</a><a href="pattern-b-sp.html">スマホ版</a></span>
+</div>
+<div class="row">
+<span class="name">案C 墨と標識<span class="desc">黒と標識の黄、罫線で区切る構成</span></span>
+<span class="links"><a href="pattern-c-ishi.html">パソコン版</a><a href="pattern-c-sp.html">スマホ版</a></span>
+</div>
+
+<h2>全6ページと、いまある見本（案A）</h2>
+<p class="lead">見本があるのは、トップと募集要項の2ページです。ほかの4ページは、案が決まってからデザインします。名前に（採用ページ）と付いている3ページが、採用ページです。</p>
+<div class="row">
+<span class="name">トップ<span class="desc">会社の入口。仕事内容、働く人、募集要項へ案内する</span></span>
+<span class="links"><a href="ui_kits/recruit-site/index.html">パソコン版</a><a href="ui_kits/recruit-site/top-mobile.html">スマホ版</a></span>
+</div>
+<div class="row">
+<span class="name">仕事内容<span class="desc">庭の工事と手入れ、緑地の手入れ、公共工事、高速道路の維持管理</span></span>
+<span class="soon">これからデザインします</span>
+</div>
+<div class="row">
+<span class="name">働く人・1日の流れ（採用ページ）<span class="desc">先輩の声、社長の言葉、朝から夕方までの流れ</span></span>
+<span class="soon">これからデザインします</span>
+</div>
+<div class="row">
+<span class="name">募集要項（採用ページ）<span class="desc">給与・休日が一目で分かる表</span></span>
+<span class="links"><a href="ui_kits/recruit-site/recruit.html">パソコン版</a><a href="ui_kits/recruit-site/recruit-mobile.html">スマホ版</a></span>
+</div>
+<div class="row">
+<span class="name">会社概要<span class="desc">許可番号、所在地、代表者、これまでの歩み</span></span>
+<span class="soon">これからデザインします</span>
+</div>
+<div class="row">
+<span class="name">応募・お問い合わせ（採用ページ）<span class="desc">応募フォーム、LINE、電話。会社へのお問い合わせも受ける</span></span>
+<span class="soon">これからデザインします</span>
+</div>
+
+<div class="notes">
+<p>写真は撮影前のため、斜線の枠で表示しています。枠の中の文字は、撮影する内容の目安です。</p>
+<p>決まっていない条件は「※後日確定」、数字は「◯」、回答や社長の言葉は「（…が入ります）」と置いています。先輩の声と1日の流れは、仮の文です。</p>
+<p>各ページの上の黒い帯で、案と、パソコン版・スマホ版を切り替えられます。「募集を止めた時の表示」も確かめられます。</p>
+<p>パソコン版は、幅 1024px 以上の画面向けです。スマホではスマホ版をご覧ください。</p>
+</div>
+</main>
+</body>
+</html>
